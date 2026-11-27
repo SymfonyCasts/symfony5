@@ -13,7 +13,7 @@ index 85a473e..f7b2d25 100644
 +LOCK_DSN=semaphore
 +###< symfony/lock ###
 diff --git a/composer.json b/composer.json
-index 99aecd8..5dfbc34 100644
+index 46e3d09..804a248 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -27,6 +27,7 @@
@@ -25,15 +25,15 @@ index 99aecd8..5dfbc34 100644
          "symfony/security-bundle": "5.3.*",
          "symfony/serializer": "5.3.*",
 diff --git a/composer.lock b/composer.lock
-index 5fbdf91..77586e3 100644
+index 9bb7fe5..2ff5b63 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "479f1d5d2cfbe2f5033d1f0f18a04be3",
-+    "content-hash": "1616f38c2d25cadbd6e221f42164cfa3",
+-    "content-hash": "3e7907f5846b999e72d9ee922e63b96f",
++    "content-hash": "7f6fd6c58e009bab662eeb44abb973d7",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",

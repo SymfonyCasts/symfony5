@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index f982549..d6917ba 100644
+index a64bd88..cc27499 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -17,6 +17,7 @@
@@ -11,15 +11,15 @@ index f982549..d6917ba 100644
          "stof/doctrine-extensions-bundle": "^1.4",
          "symfony/asset": "5.3.*",
 diff --git a/composer.lock b/composer.lock
-index 1e692a9..56fb4df 100644
+index a66f32a..543bc7c 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "f5a475b4fdfa86049a0cd03c71b8c2d2",
-+    "content-hash": "317181b1ed449a059250274dbea2ee1c",
+-    "content-hash": "710070fb6bcfae880ec77d19ff1503ff",
++    "content-hash": "1a437b82eca9e61be8836ba6d73b3ae3",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",

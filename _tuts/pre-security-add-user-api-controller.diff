@@ -19,7 +19,7 @@ index 0000000..c6eb419
 +    }
 +}
 diff --git a/composer.lock b/composer.lock
-index c94b51a..773a212 100644
+index ca02eb3..8c0dee7 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -1825,6 +1825,7 @@

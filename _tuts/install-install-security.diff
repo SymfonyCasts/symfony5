@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index da7ed4a..a6c136a 100644
+index 381d2ba..e5d99b5 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -23,6 +23,7 @@
@@ -11,15 +11,15 @@ index da7ed4a..a6c136a 100644
          "symfony/twig-bundle": "5.3.*",
          "symfony/ux-chartjs": "^1.3",
 diff --git a/composer.lock b/composer.lock
-index 773a212..5cf48ed 100644
+index 8c0dee7..6ee6c34 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "0236fda795ac624ae2310b8dfa9ba0b9",
-+    "content-hash": "2c27c5806d74669a374de38a4d90ea3f",
+-    "content-hash": "3b10c008e2a2b05dbde7b985c9e3ce31",
++    "content-hash": "694afb85e7b370901399aef73f5065c9",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",

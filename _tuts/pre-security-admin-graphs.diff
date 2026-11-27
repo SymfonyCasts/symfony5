@@ -16,7 +16,7 @@ index a1c6e90..fb0dbf0 100644
      "entrypoints": []
  }
 diff --git a/composer.json b/composer.json
-index 3cbb930..da7ed4a 100644
+index 7746578..381d2ba 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -25,6 +25,7 @@
@@ -28,15 +28,15 @@ index 3cbb930..da7ed4a 100644
          "symfony/yaml": "5.3.*",
          "twig/extra-bundle": "^2.12|^3.0",
 diff --git a/composer.lock b/composer.lock
-index 4333623..c94b51a 100644
+index 8c60775..ca02eb3 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "ef05553c9c82ee017b077916e87be9c2",
-+    "content-hash": "0236fda795ac624ae2310b8dfa9ba0b9",
+-    "content-hash": "685767b3b527578af0f3b63325598b36",
++    "content-hash": "3b10c008e2a2b05dbde7b985c9e3ce31",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",
