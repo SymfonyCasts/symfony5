@@ -11,7 +11,7 @@ index 9501a4d..2cb271b 100644
 +SENTRY_DSN=
 +###< sentry/sentry-symfony ###
 diff --git a/composer.json b/composer.json
-index f4d6945..cf34114 100755
+index f8cb54e..4883d8c 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -5,8 +5,10 @@
@@ -26,15 +26,15 @@ index f4d6945..cf34114 100755
          "symfony/console": "5.0.*",
          "symfony/debug-bundle": "5.0.*",
 diff --git a/composer.lock b/composer.lock
-index 1f92dc3..19cccb6 100644
+index a653990..94a667a 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,147 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "a31f079e56b6e953317d83c2e8e6a656",
-+    "content-hash": "315fa143fbf24f9061c432c529ea3d2f",
+-    "content-hash": "0757cdd8d14f8322a8e320972b92a758",
++    "content-hash": "16a787f3bb584b54c588795c05b6195e",
      "packages": [
 +        {
 +            "name": "clue/stream-filter",

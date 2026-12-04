@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index b4284f0..7de8d82 100755
+index 68729cd..b5392e4 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -2,7 +2,7 @@
@@ -21,15 +21,15 @@ index b4284f0..7de8d82 100755
          "allow-plugins": {
              "symfony/flex": true
 diff --git a/composer.lock b/composer.lock
-index 0b6bc0f..5c7cfe4 100644
+index 61fe154..fa6e1e8 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "00a873d9f4c0e2457b377c9d925ba06b",
-+    "content-hash": "61017aefb63b9dd95bf04fdadb623989",
+-    "content-hash": "1ed281c5c0c68be8fbeb11e8be2f790f",
++    "content-hash": "f01f1cd92dfe40baffefae4b8362f1dd",
      "packages": [
          {
              "name": "clue/stream-filter",

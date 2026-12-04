@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index c94b1a1..9bb2265 100755
+index 2f3bcc1..cb17354 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -7,6 +7,7 @@
@@ -11,15 +11,15 @@ index c94b1a1..9bb2265 100755
          "symfony/flex": "^1.3.1",
          "symfony/framework-bundle": "5.0.*",
 diff --git a/composer.lock b/composer.lock
-index ff4555e..b154add 100644
+index b67272e..000938c 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "af7d57d0a18e95d5231d8ebc6b2a0711",
-+    "content-hash": "0570f9a571af9ab3a27d30905d11b878",
+-    "content-hash": "6e195456aebe804960ed8f41428e2607",
++    "content-hash": "1c7528e23c7c08b387d2112c4cf59c47",
      "packages": [
          {
              "name": "doctrine/annotations",

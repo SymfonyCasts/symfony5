@@ -43,7 +43,7 @@ index 0000000..1748c14
 +
 +console.log('Hello Webpack Encore! Edit me in assets/js/app.js');
 diff --git a/composer.json b/composer.json
-index 213c92e..15b955b 100755
+index c9dc928..d0ea003 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -18,6 +18,7 @@
@@ -55,15 +55,15 @@ index 213c92e..15b955b 100755
      },
      "require-dev": {
 diff --git a/composer.lock b/composer.lock
-index 937a863..37722cc 100644
+index 7db170f..9810aca 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "fca94d2e0cd8445c2fabb6a08c7264cf",
-+    "content-hash": "4c5876255c8180f816345d2f1cc3212c",
+-    "content-hash": "58f4cd48222045307cfa42cccf6f7677",
++    "content-hash": "ef70def42708e188fa8344804796f0dd",
      "packages": [
          {
              "name": "doctrine/annotations",

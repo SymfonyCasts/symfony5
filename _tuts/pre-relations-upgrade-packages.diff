@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index bae8447..64f3871 100755
+index 1228750..e1fbbb0 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -14,25 +14,25 @@
@@ -38,7 +38,7 @@ index bae8447..64f3871 100755
          "zenstruck/foundry": "^1.1"
      },
      "config": {
-@@ -84,7 +84,7 @@
+@@ -89,7 +89,7 @@
      "extra": {
          "symfony": {
              "allow-contrib": false,
@@ -48,15 +48,15 @@ index bae8447..64f3871 100755
      }
  }
 diff --git a/composer.lock b/composer.lock
-index df351eb..1f60809 100644
+index 2b9727d..7c12507 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "f67040c2bfced679c741764c3124087a",
-+    "content-hash": "929b96365b83ebf2ade5f30fcd5b6c87",
+-    "content-hash": "ac22960c4290345928517bdd2f0ddbf9",
++    "content-hash": "814b587f1561b33d5ed73d071a6220b2",
      "packages": [
          {
              "name": "behat/transliterator",

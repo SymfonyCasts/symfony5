@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 988bb7c..c94b1a1 100755
+index 4557d0c..2f3bcc1 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -15,6 +15,7 @@
@@ -11,15 +11,15 @@ index 988bb7c..c94b1a1 100755
      "config": {
          "preferred-install": {
 diff --git a/composer.lock b/composer.lock
-index 82563d3..ff4555e 100644
+index bb69a99..b67272e 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "ade19423c2eff78a522bfb2b44ed4c51",
-+    "content-hash": "af7d57d0a18e95d5231d8ebc6b2a0711",
+-    "content-hash": "ba0b8ca53f052d7e7dfb5c7bb6a92ee3",
++    "content-hash": "6e195456aebe804960ed8f41428e2607",
      "packages": [
          {
              "name": "doctrine/annotations",

@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 64a0ec3..f4d6945 100755
+index 139208f..f8cb54e 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -5,6 +5,7 @@
@@ -11,15 +11,15 @@ index 64a0ec3..f4d6945 100755
          "symfony/asset": "5.0.*",
          "symfony/console": "5.0.*",
 diff --git a/composer.lock b/composer.lock
-index 19cbc99..1f92dc3 100644
+index e07412c..a653990 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "d4307ccaa1f0703f8e7eba20a871539d",
-+    "content-hash": "a31f079e56b6e953317d83c2e8e6a656",
+-    "content-hash": "875719f0c8d7f7f426e3633f05487acb",
++    "content-hash": "0757cdd8d14f8322a8e320972b92a758",
      "packages": [
          {
              "name": "doctrine/annotations",

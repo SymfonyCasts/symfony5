@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 7d56f2a..b8d9616 100755
+index d1431d8..82d6fdf 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -20,6 +20,7 @@
@@ -11,15 +11,15 @@ index 7d56f2a..b8d9616 100755
          "symfony/twig-bundle": "5.3.*",
          "symfony/webpack-encore-bundle": "^1.7",
 diff --git a/composer.lock b/composer.lock
-index 64c0010..eb27daa 100644
+index 6afeff2..28411e3 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "8898b8971f46347593600ffc13c34ba1",
-+    "content-hash": "b0f1dd51b500532d9124e2015885390b",
+-    "content-hash": "06d08424d35ef5ae63e8476d0125bc5e",
++    "content-hash": "3443dfe9cb7b38bd3a7ae429b8194f2d",
      "packages": [
          {
              "name": "behat/transliterator",

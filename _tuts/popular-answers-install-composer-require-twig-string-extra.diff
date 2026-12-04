@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 30834e2..2551cd2 100755
+index 56e33c0..7948b24 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -26,6 +26,7 @@
@@ -11,15 +11,15 @@ index 30834e2..2551cd2 100755
      },
      "require-dev": {
 diff --git a/composer.lock b/composer.lock
-index 4b614fb..58947d4 100644
+index 3176a47..dc250f9 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "3c396dfd7921be3d81c479ca8fbf5e62",
-+    "content-hash": "a611385a7c92f93228aa5ce1503f29f9",
+-    "content-hash": "4123f7d59cccfa47e560e1e52c9ef56c",
++    "content-hash": "e611efc2838b46bb76fbd321387d663d",
      "packages": [
          {
              "name": "behat/transliterator",

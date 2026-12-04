@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 7661dca..30834e2 100755
+index 2174eae..56e33c0 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -2,7 +2,7 @@
@@ -30,19 +30,19 @@ index 7661dca..30834e2 100755
 -            "symfony/flex": true
 +            "symfony/flex": true,
 +            "symfony/runtime": true
-         }
-     },
-     "autoload": {
+         },
+         "policy": {
+             "advisories": {
 diff --git a/composer.lock b/composer.lock
-index 22faeae..4b614fb 100644
+index 1879300..3176a47 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "5d503411e1ccea740a1e88d02d582855",
-+    "content-hash": "3c396dfd7921be3d81c479ca8fbf5e62",
+-    "content-hash": "301b36c94ba3342d8d409a59ca60d18c",
++    "content-hash": "4123f7d59cccfa47e560e1e52c9ef56c",
      "packages": [
          {
              "name": "behat/transliterator",

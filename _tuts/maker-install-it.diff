@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index cf34114..be8f3da 100755
+index 4883d8c..2df86e0 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -24,6 +24,7 @@
@@ -11,15 +11,15 @@ index cf34114..be8f3da 100755
      },
      "config": {
 diff --git a/composer.lock b/composer.lock
-index 19cccb6..0478697 100644
+index 94a667a..36fdcf7 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "315fa143fbf24f9061c432c529ea3d2f",
-+    "content-hash": "b3fe2759a0e46cbab7868c6312f409d0",
+-    "content-hash": "16a787f3bb584b54c588795c05b6195e",
++    "content-hash": "7a29496a57259ae1068231f7920265e6",
      "packages": [
          {
              "name": "clue/stream-filter",

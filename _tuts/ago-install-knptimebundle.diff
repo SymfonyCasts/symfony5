@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index e1e8ed1..4d0acf3 100755
+index 8080870..16a8e9b 100755
 --- a/composer.json
 +++ b/composer.json
 @@ -10,6 +10,7 @@
@@ -11,15 +11,15 @@ index e1e8ed1..4d0acf3 100755
          "sentry/sentry-symfony": "^4.0",
          "symfony/asset": "5.1.*",
 diff --git a/composer.lock b/composer.lock
-index ef0e3a4..d81c373 100644
+index 46d4850..47c9bf3 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "11d28954bf82119a18e9c4449ae30b7e",
-+    "content-hash": "737b271607d9819e81f6bebc6c130e34",
+-    "content-hash": "defbbcac0641e965611cb811dc7fd9f2",
++    "content-hash": "9f8355278e473f8c6c31318987806d0b",
      "packages": [
          {
              "name": "clue/stream-filter",
